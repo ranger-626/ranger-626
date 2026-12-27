@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="340" viewBox="0 0 280 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13111C" />
+      <stop offset="100%" stop-color="#1E1830" />
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="277" height="337" rx="18" fill="url(#bg)" stroke="url(#border)" stroke-width="2" />
+  <circle cx="140" cy="142" r="110" fill="url(#glow)" />
+
+  <!-- Starry accents -->
+  <path d="M52 56 L54.5 62 L60.5 64.5 L54.5 67 L52 73 L49.5 67 L43.5 64.5 L49.5 62 Z" fill="#F472B6" opacity="0.85" />
+  <path d="M226 84 L228 89 L233 91 L228 93 L226 98 L224 93 L219 91 L224 89 Z" fill="#C084FC" opacity="0.85" />
+  <circle cx="212" cy="48" r="2.5" fill="#E9D5FF" opacity="0.7" />
+  <circle cx="64" cy="236" r="2" fill="#F9A8D4" opacity="0.65" />
+  <circle cx="222" cy="222" r="2.5" fill="#A5B4FC" opacity="0.65" />
+
+  <!-- Minimalist anime silhouette / frame -->
+  <circle cx="140" cy="138" r="54" fill="#1F1A33" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5" />
+  <path d="M140 100 L146 124 L170 130 L146 136 L140 160 L134 136 L110 130 L134 124 Z" fill="url(#border)" opacity="0.9" />
+
+  <text x="140" y="232" text-anchor="middle" fill="#E9D5FF" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.5">ANIME AVATAR</text>
+  <text x="140" y="260" text-anchor="middle" fill="#A1A1AA" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12">把你喜欢的二次元立绘</text>
+  <text x="140" y="280" text-anchor="middle" fill="#A1A1AA" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12">或 GIF 替换到这里</text>
+  <text x="140" y="308" text-anchor="middle" fill="#71717A" font-family="'Fira Code', monospace" font-size="10">assets/character.svg</text>
+</svg>
